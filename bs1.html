@@ -1,0 +1,539 @@
+<html>
+
+<head>
+    <title>BS Project </title>
+    <style>
+        body {
+            background: linear-gradient(to right, #f192b5 0%, #33577b 100%);
+            opacity: 1;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+
+        h2 {
+            text-align: start;
+            font-size: medium;
+            font-weight: bold;
+            font-style: italic;
+            color: #33577b;
+            margin: 10px;
+            padding: 10pxpx;
+            margin-right: 10px;
+        }
+
+        .navbar {
+
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            background-color: transparent;
+            height: 70px;
+            align-items: center;
+            padding: 0px 8px;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .center {
+            display: flex;
+            background-color: transparent;
+            color: transparent;
+            justify-content: space-between;
+            font-weight: 600;
+            font-size: large;
+            /* padding: 50px; */
+            flex-direction: row;
+            gap: 30px;
+        }
+
+        .a:hover {
+            /* background-color: #33577b; */
+            color: #f192b5;
+            cursor: pointer;
+            transition: 5s;
+            border: 2px;
+            padding: 10px;
+        }
+
+        .search {
+            height: 50%;
+            width: 300px;
+            border: 5px rgb(206, 173, 235);
+            border: none;
+            border-radius: 4px;
+            padding: 2px 4px;
+        }
+
+        .search:hover {
+            border: 2px solid rgb(235, 143, 186);
+            cursor: pointer;
+        }
+
+        .myclass>img {
+            float: left;
+            /* float: right; */
+            margin-right: 50px;
+            height: 500px;
+            width: 450px;
+            margin: 20px;
+            padding-left: 20px;
+            border-radius: 15px;
+        }
+
+        .myclass1>h1 {
+            /* align-items:center; */
+            text-align: center;
+            justify-content: center;
+            color: #f192b5;
+            margin-right: 50px;
+            background-color: transparent;
+        }
+
+        .myclass1>p {
+            align-items: center;
+
+        }
+
+        .card-container {
+            width: 100%;
+            display: flex;
+            /* grid-template-columns: auto auto auto auto; */
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            background-color: transparent;
+            gap: 10px;
+        }
+
+        .card {
+            width: 22%;
+            border-radius: 10px;
+            border: 2px solid #f192b5;
+            background-color: #33577b;
+            padding: 10px;
+
+        }
+
+        .card-image {
+            height: 150px;
+            width: 100px;
+            display: block;
+            margin: 0px auto;
+        }
+
+        .card-content {
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+            justify-content: center;
+        }
+
+        .card-content,
+        a {
+            text-decoration: none;
+            margin: 10px 0px;
+
+        }
+
+        .card-content,
+        a:hover {
+            color: white;
+            transition: 0.3s;
+        }
+
+        .card-content,
+        span {
+            color: black;
+        }
+
+        .card-btn {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .btn1 {
+            background-color: #f192b5;
+            color: white;
+            font-weight: bold;
+            padding: 9px 15px;
+            border-bottom: 5px;
+            border-radius: 7px;
+
+        }
+
+        .btn1:hover {
+            background-color: #33577b;
+            color: white;
+            transition: 0.3s;
+        }
+
+        footer {
+            background-color: black;
+            justify-content: center;
+            color: beige;
+            padding: 20px;
+            margin: 0px;
+            text-align: center;
+            border-radius: 8px;
+        }
+
+        .grid-items {
+            display: grid;
+            grid-template-columns: auto auto auto auto;
+            gap: 10px;
+        }
+    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary" class="bg-dark text-white">
+        <div class="container-fluid ">
+            <a class="navbar-brand" href="#">BAJAJ</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Motor Cycle</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">3 wheller and Qute</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#"> shareholders</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Dropdown
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Sports</a></li>
+                            <li><a class="dropdown-item" href="#">Naked bikes</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">All Categories</a></li>
+                        </ul>
+                    </li>
+                    <!-- <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+        </li> -->
+                </ul>
+                <form class="d-flex">
+                    <input class="form-control me-2" type="search" placeholder="Search for bikes , events ar rides"
+                        aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <div id="carouselExample" class="carousel slide">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="./assets/pulsar1.jpeg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="./assets/bs/assets/pulsar2.webp" class="mx-auto-d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="./assets/bs/assets/400.jpg" class="d-block w-100" alt="...">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <h3 class="bg-dark text-light p-3">India’s No.1 sports motorcycle hits the 2 crore mark and the celebrations are on
+        us! We are thanking Pulsarmaniacs with never before special prices. Come join the gang of Pulsarmaniacs.
+
+        Include Discontinued Bikes
+    </h3>
+
+    <div class="grid-items">
+
+        <div class="card" style="width: 18rem;">
+            <img class="card-img-top" src="./assets/bs/assets/ns400.jpeg" alt="C1" style="width: 100%;">
+            <div class="card-body">
+                <h4>Pulsar NS 400Z "Prize=&#8377;2.5L"</h4>
+                <p class="card-text">The Pulsar NS400Z is Bajaj's most powerful streetfighter, equipped with a 373cc
+                    liquid-cooled engine that produces 43 PS of power and 35 Nm of torque. It features advanced
+                    technologies like a bi-directional quickshifter, ride-by-wire throttle, traction control, and four
+                    ride modes for a dynamic riding experience. The bike also includes premium components such as USD
+                    front forks, dual-channel ABS, and radial tyres for enhanced handling and safety. With its
+                    aggressive design and sporty performance.
+                </p>
+
+                <button class="btn btn-info p-3">Book Now</button>
+                <button class="btn btn-info p-3">Explore now</button>
+
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img class="card-img-top" src="./assets/bs/assets/n250.jpeg" alt="C1" style="width: 92%;">
+            <div class="card-body">
+                <h4>Pulsar N250 "Prize=&#8377;2L"</h4>
+                <p class="card-text">The Bajaj Pulsar N250 is a 249 cc single‑cylinder, oil‑cooled street‑fighter
+                    punching out around 24.5 PS at 8,750 rpm and 21.5 Nm at 6,500 rpm, paired with a 5‑speed gearbox and
+                    slipper clutch for confident mid‑range punch
+
+                </p>
+
+                <button class="btn btn-info p-3">Book Now</button>
+                <button class="btn btn-info p-3">Explore now</button>
+
+            </div>
+        </div>
+
+
+        <div class="card" style="width: 18rem;">
+            <img class="card-img-top" src="./assets/bs/assets/220f.jpeg" alt="C1" style="width: 100%;">
+            <div class="card-body">
+                <h4>Bajaj Pulsar220F "prize=&#8377;2L</h4>
+                <p class="card-text">The Bajaj Pulsar 220F is a powerful semi-faired motorcycle known for its sporty
+                    look and strong road presence. It is powered by a 220cc oil-cooled, DTS-i engine that delivers 20 PS
+                    of power and 18.55 Nm of torque, making it great for both city and highway rides. The bike features
+                    a 5-speed gearbox, projector headlamp, single-channel ABS, and rear nitrox suspension for a
+                    comfortable ride. With a 15-liter fuel tank and a kerb weight of around 160 kg, it remains a
+                    favorite among performance-oriented commuters.
+                </p>
+                <button class="btn btn-info p-3">Book Now</button>
+                <button class="btn btn-info p-3">Explore now</button>
+
+
+            </div>
+        </div>
+
+
+        <div class="card" style="width: 18rem;">
+            <img class="card-img-top" src="./assets/bs/assets/ns200.jpeg" alt="C1" style="width: 100%;">
+            <div class="card-body">
+                <h4>Bajaj Pulsar NS200 "prize=&#8377;2L</h4>
+                <p class="card-text">The Bajaj Pulsar NS200 is a sporty streetfighter powered by a 199.5cc
+                    liquid-cooled, single-cylinder engine that produces 24.5 PS of power and 18.7 Nm of torque.
+                    It comes with a 6-speed gearbox, offering smooth acceleration and good high-speed performance.
+                    The bike features upside-down front forks, a rear monoshock, and dual-channel ABS for better
+                    stability and braking.
+                    Its muscular design, LED headlamp, and sharp tank shrouds give it an aggressive look.
+                    With a kerb weight of around 158 kg and a 12-litre fuel tank, it offers a balance between power and
+                    efficiency.</p>
+
+                <button class="btn btn-info p-3">Book Now</button>
+                <button class="btn btn-info p-3">Explore now</button>
+
+            </div>
+        </div>
+
+
+        <div class="card" style="width: 18rem;">
+            <img class="card-img-top" src="./assets/bs/assets/rs200.jpeg" alt="C1" style="width: 100%;">
+            <div class="card-body">
+                <h4>Bajaj Pulsar RS200 "prize=&#8377;2L</h4>
+                <p class="card-text">The Bajaj Pulsar RS200 is a fully-faired sports bike powered by a 199.5cc
+                    liquid-cooled, single-cylinder engine that produces 24.5 PS of power and 18.7 Nm of torque.
+                    It is equipped with a 6-speed gearbox and is known for its smooth power delivery and sporty
+                    performance.
+                    The bike features dual-channel ABS, telescopic front forks, and a nitrox rear monoshock for enhanced
+                    control and braking.
+                    Its aggressive fairing design, twin-projector headlamps, and aerodynamic styling make it stand out
+                    on the road.
+
+                </p>
+
+                <button class="btn btn-info p-3">Book Now</button>
+                <button class="btn btn-info p-3">Explore now</button>
+
+            </div>
+        </div>
+
+
+        <div class="card" style="width: 18rem;">
+            <img class="card-img-top" src="./assets/bs/assets/n160.jpeg" alt="C1" style="width: 100%;">
+            <div class="card-body">
+                <h4>Bajaj Pulsar N160 "prize=&#8377;2.2L</h4>
+                <p class="card-text">The Bajaj Pulsar N160 is a 164.82cc oil-cooled, single-cylinder bike built for city
+                    and occasional highway rides.
+                    It produces 16 PS of power and 14.65 Nm of torque, paired with a 5-speed gearbox.
+                    The bike comes with dual-channel ABS, telescopic front forks, and a monoshock at the rear.
+                    It has a sharp headlamp design with LED projector lighting for better visibility.
+                    A digital-analogue instrument cluster and USB charging port add to its convenience.
+                    With a 14-litre fuel tank and 152 kg weight, it offers a good balance of power and mileage.</p>
+
+                <button class="btn btn-info p-3">Book Now</button>
+                <button class="btn btn-info p-3">Explore now</button>
+
+            </div>
+        </div>
+
+
+        <div class="card" style="width: 18rem;">
+            <img class="card-img-top" src="./assets/bs/assets/ns160.jpeg" alt="C1" style="width: 100%;">
+            <div class="card-body">
+                <h4>Bajaj Pulsar NS160 "prize=&#8377;2.2L</h4>
+                <p class="card-text">The Bajaj Pulsar NS160 is a muscular street bike with a 164.82cc oil-cooled,
+                    single-cylinder engine.
+                    It produces 16 PS of power and 14.65 Nm of torque, paired with a 5-speed gearbox.
+                    The bike features dual-channel ABS, a 300mm front disc, and a 230mm rear disc for strong braking.
+                    It comes with a projector LED headlamp and a semi-digital instrument cluster.
+                    With a 14-litre fuel tank and a kerb weight of around 152 kg, it balances efficiency and
+                    performance.
+                    The N160 offers a refined ride, sharp handling, and a sporty look ideal for daily use.
+
+                </p>
+
+                <button class="btn btn-info p-3">Book Now</button>
+                <button class="btn btn-info p-3">Explore now</button>
+
+            </div>
+        </div>
+
+
+
+
+
+        <div class="card" style="width: 18rem;">
+            <img class="card-img-top" src="./assets/bs/assets/150.jpeg" alt="C1" style="width: 100%;">
+            <div class="card-body">
+                <h4> Bajaj Pulsar 150 Prize="&#8377;1.5L</h4>
+                <p class="card-text">
+
+                    The Bajaj Pulsar 150 is a popular commuter bike with a 149.5cc air-cooled, single-cylinder engine.
+                    It delivers 14 PS of power and 13.25 Nm of torque, mated to a 5-speed gearbox.
+                    The bike comes with front disc and rear drum brakes, and single-channel ABS for safety.
+                    It features a muscular tank, sporty graphics, and a semi-digital instrument cluster.
+                    With a kerb weight of around 150 kg and a 15-litre fuel tank, it’s built for daily rides.
+                    Known for its reliability, comfort, and mileage, the Pulsar 150 is a long-time favorite.
+
+                </p>
+
+                <button class="btn btn-info p-3">Book Now</button>
+                <button class="btn btn-info p-3">Explore now</button>
+
+            </div>
+        </div>
+
+        <div class="card" style="width: 18rem;">
+            <img class="card-img-top" src="./assets/bs/assets/ns125.jpeg" alt="C1" style="width: 100%;">
+            <div class="card-body">
+                <h4>Pulsar NS125 prize="&#8377;1.8L</h4>
+                <p class="card-text">
+
+
+                    The Bajaj Pulsar NS125 is a lightweight street bike powered by a 124.45cc air-cooled engine.
+                    It produces 11.99 PS of power and 11 Nm of torque, paired with a 5-speed gearbox.
+                    The bike features telescopic front forks and twin rear shock absorbers for balanced handling.
+                    It comes with a front disc and rear drum brake, along with CBS for added safety.
+                    With a sporty design inspired by the NS200, it includes sharp body panels and split grab rails.
+                    Weighing about 144 kg with a 12-litre fuel tank, it’s ideal for daily commuting with style.
+
+                </p>
+
+                <button class="btn btn-info p-3">Book Now</button>
+                <button class="btn btn-info p-3">Explore now</button>
+
+
+            </div>
+        </div>
+
+
+        <div class="card" style="width: 18rem;">
+            <img class="card-img-top" src="./assets/bs/assets/n150.jpeg" alt="C1" style="width: 100%;">
+            <div class="card-body">
+                <h4>Bajaj Pulsar N150 Prize="&#8377; 1.8L"</h4>
+                <p class="card-text">
+
+
+                    The Bajaj Pulsar N150 is powered by a 149.5 cc air-cooled, single-cylinder engine, producing around
+                    13.5 PS of power and 13.4 Nm of torque.
+                    It comes with a smooth 5-speed gearbox that caters well to both city traffic and spirited open-road
+                    riding.
+                    You get telescopic front forks and a rear nitrox monoshock, delivering a confident, balanced ride.
+                    Braking is handled by a front disc and rear drum setup, with single-channel ABS ensuring safer
+                    stops.
+                    Its sharp streetfighter styling, semi-digital console, and LED tail lamp give it a sporty, modern
+                    look.
+
+
+                </p>
+
+                <button class="btn btn-info p-3">Book Now</button>
+                <button class="btn btn-info p-3">Explore now</button>
+            </div>
+        </div>
+
+
+        <div class="card" style="width: 18rem;">
+            <img class="card-img-top" src="./assets/bs/assets/180.jpeg" alt="C1" style="width: 100%;">
+            <div class="card-body">
+                <h4>Bajaj Pulsar 180 Prize="&#8377; 1.8L"</h4>
+                <p class="card-text">
+                    The Bajaj Pulsar 180 is powered by a 178.6cc air-cooled, single-cylinder DTS-i engine.
+                    It delivers 17 PS of power and 14.2 Nm of torque, paired with a 5-speed gearbox.
+                    The bike features telescopic front forks and adjustable Nitrox rear shock absorbers.
+                    It comes with front and rear disc brakes along with single-channel ABS for safety.
+                    Its semi-faired design, muscular tank, and sharp graphics give it a bold look.
+                    With a 15-litre fuel tank and around 151 kg kerb weight, it offers a good mix of power and comfort.
+                    Its sharp streetfighter styling, semi-digital console, and LED tail lamp give it a sporty, modern
+                    look.
+
+                </p>
+
+                <button class="btn btn-info  p-3">Book Now</button>
+                <button class="btn btn-info  p-3">Explore now</button>
+
+            </div>
+        </div>
+
+
+        <div class="card" style="width: 18rem;">
+            <img class="card-img-top" src="./assets/bs/assets/p150.jpeg" alt="C1" style="width: 100%;">
+            <div class="card-body">
+                <h4>Bajaj Pulsar P150 prize="&#8377; 1.8L" </h4>
+                <p class="card-text">
+
+
+                    The Bajaj Pulsar 150 is powered by a 149.5 cc air-cooled, single-cylinder engine delivering around
+                    14 PS of power and 13.25 Nm of torque.
+                    It’s equipped with a 5-speed gearbox that ensures smooth city commuting and decent highway cruising.
+                    Braking is handled by a front disc and rear drum setup, with single-channel ABS for improved safety.
+                    The bike rides on telescopic front forks and twin rear shocks for a balanced and comfortable
+                    experience.
+                    Its muscular tank design, sporty graphics, and semi-digital instrument cluster give it a modern
+                    appeal.
+
+                </p>
+
+                <button class="btn btn-info p-3">Book Now</button>
+                <button class="btn btn-info p-3">Explore now</button>
+
+
+            </div>
+        </div>
+
+
+
+
+    </div>
+
+</body>
+
+</html>
